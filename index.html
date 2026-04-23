@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEV SKETCHERS — Design Collective</title>
+    <meta name="author" content="Sekhar">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,700&family=Outfit:wght@200;500;800&display=swap" rel="stylesheet" />
+    <style>
+        :root {
+            --bg: #080808;
+            --text: #ffffff;
+            --accent: #ff4d00;
+            --muted: rgba(255, 255, 255, 0.4);
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Outfit', sans-serif;
+            line-height: 1.5;
+        }
+
+        header {
+            padding: 2.5rem 5%;
+            display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 1px solid var(--border);
+        }
+        .logo { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; }
+        .logo span { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--accent); }
+
+        main { padding: 6rem 5%; }
+
+        .hero { max-width: 1200px; margin-bottom: 10rem; }
+        h1 { font-size: 8rem; font-weight: 800; line-height: 0.9; letter-spacing: -0.05em; margin-bottom: 2rem; }
+        h1 em { font-family: 'Cormorant Garamond', serif; font-weight: 700; color: var(--accent); }
+
+        .service-item { 
+            border-left: 1px solid var(--border); padding-left: 2rem; 
+            transition: all 0.4s ease;
+        }
+        .service-item:hover { 
+            border-left: 4px solid var(--accent); 
+            padding-left: 2.2rem;
+            background: rgba(255, 77, 0, 0.05);
+        }
+        .service-item h3 { font-size: 2rem; margin-bottom: 1rem; transition: color 0.3s; }
+        .service-item:hover h3 { color: var(--accent); }
+        .service-item p { color: var(--muted); font-weight: 200; }
+
+        .footer { padding: 10rem 5%; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: flex-end; }
+        .footer h2 { font-size: 4rem; max-width: 500px; line-height: 1.1; }
+        .cta-arrow { font-size: 5rem; color: var(--accent); text-decoration: none; transition: 0.3s; }
+        .cta-arrow:hover { transform: translateX(20px); }
+
+        /* Background Grain Effect */
+        body::before {
+            content: "";
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: url("https://grainy-gradients.vercel.app/noise.svg");
+            opacity: 0.05; pointer-events: none; z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">D<span>SK</span></div>
+        <nav style="display: flex; gap: 3rem; font-size: 0.9rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em;">
+            <span style="display: flex; flex-direction: column;">
+                Project Index
+                <span style="font-size: 0.5rem; color: var(--accent); opacity: 0.6; margin-top: 0.2rem;">CURATED BY SEKHAR</span>
+            </span>
+            <span>The Studio</span>
+            <span>Contact</span>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <h1>Sketching <br> the <em>Future</em> <br> of Web.</h1>
+            <p style="font-size: 1.5rem; max-width: 600px; color: var(--muted); margin-top: 2rem; font-weight: 200;">We transform nebulous ideas into sharp, high-fidelity digital interfaces that command attention and drive conversion.</p>
+        </div>
+
+        <div class="service-grid">
+            <div class="service-item">
+                <h3>Visual ID</h3>
+                <p>Creating core visual languages that define brands across every digital touchpoint.</p>
+            </div>
+            <div class="service-item">
+                <h3>UX Audit</h3>
+                <p>Meticulous analysis of user pathways to eliminate friction and enhance functional joy.</p>
+            </div>
+            <div class="service-item">
+                <h3>Prototyping</h3>
+                <p>Rapid deployment of interactive models to validate logic and aesthetic before build.</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="footer">
+        <h2>Ready to build something iconic?</h2>
+        <a href="#" class="cta-arrow">→</a>
+    </div>
+</body>
+</html>
